@@ -5,58 +5,62 @@
   <meta name="color-scheme" content="light">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Jazzy J&#39;s Barbershop &amp; Salon — Social Media &amp; Growth Sample Pack</title>
+  <title>Sample Social Posts — Jazzy J&#39;s Barbershop &amp; Salon</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../static/styles.css">
   <style>
-    .demo-shell {
-      max-inline-size: 36rem;
+    body.sample-pack-view {
+      background: #f6f3ee;
+      color: #181614;
+      margin: 0;
+    }
+    .sample-shell {
+      max-inline-size: 29rem;
       margin-inline: auto;
-      padding: 1.25rem 1rem 4rem;
+      padding: 1.5rem 1rem 3.25rem;
     }
-    .demo-carousel {
-      position: relative;
-      margin-block: 1rem 1.75rem;
+    .sample-top-intro {
+      text-align: center;
+      margin-block-end: 1.25rem;
     }
-    .demo-carousel-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.75rem;
-      margin-block-end: 0.75rem;
-    }
-    .demo-carousel-controls {
-      display: flex;
-      gap: 0.5rem;
-    }
-    .demo-carousel-controls button {
-      min-inline-size: 2.5rem;
-      min-block-size: 2.5rem;
-      padding: 0.4rem 0.85rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 0.85rem;
+    .sample-kicker {
+      display: inline-block;
+      font-size: 0.72rem;
       font-weight: 600;
-      cursor: pointer;
-      touch-action: manipulation;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #5c554c;
+      background: rgba(24, 22, 20, 0.06);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-block-end: 0.65rem;
     }
-    .demo-carousel-controls button:focus-visible,
-    .demo-carousel-markers button:focus-visible {
-      outline: 2px solid var(--text);
-      outline-offset: 2px;
+    .sample-top-intro h1 {
+      font-size: clamp(1.95rem, 6.5vw, 2.5rem);
+      line-height: 1.08;
+      margin: 0 0 0.4rem;
+    }
+    .sample-top-intro p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: #5c554c;
+    }
+
+    /* Clean Phone-Native Social Post Carousel */
+    .demo-carousel {
+      margin-block-end: 1.75rem;
     }
     .demo-carousel-track {
       display: flex;
-      gap: 1rem;
+      gap: 0.85rem;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
       overscroll-behavior-x: contain;
       touch-action: manipulation;
       scrollbar-width: none;
+      padding-block: 0.25rem;
     }
     .demo-carousel-track::-webkit-scrollbar {
       display: none;
@@ -77,27 +81,27 @@
     .demo-carousel-track > :last-child {
       order: calc(-1 * clamp(0, 2 - var(--current), 1));
     }
-    .social-mock-card {
+
+    .ig-card {
       background: #ffffff;
-      border: 1px solid var(--border-subtle);
-      border-radius: 1.15rem;
+      border: 1px solid rgba(24, 22, 20, 0.1);
+      border-radius: 1.25rem;
       overflow: hidden;
-      box-shadow: 0 8px 24px rgba(24, 22, 20, 0.06);
+      box-shadow: 0 12px 30px -10px rgba(24, 22, 20, 0.12);
     }
-    .social-mock-head {
+    .ig-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 0.8rem 1rem;
-      border-block-end: 1px solid var(--border-subtle);
-      font-size: 0.84rem;
+      padding: 0.75rem 0.95rem;
+      border-block-end: 1px solid rgba(24, 22, 20, 0.07);
     }
-    .social-avatar-row {
+    .ig-user {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.55rem;
     }
-    .social-avatar {
+    .ig-avatar {
       inline-size: 2rem;
       block-size: 2rem;
       border-radius: 999px;
@@ -106,77 +110,108 @@
       display: grid;
       place-items: center;
       font-family: "Instrument Serif", Georgia, serif;
-      font-size: 1rem;
+      font-size: 0.95rem;
+      flex-shrink: 0;
     }
-    .social-channel-pill {
+    .ig-handle {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+    .ig-loc {
+      display: block;
+      font-size: 0.73rem;
+      color: #6b645b;
+    }
+    .ig-count {
       font-size: 0.72rem;
       font-weight: 600;
-      padding: 0.22rem 0.55rem;
+      color: #5c554c;
+      background: #f3efe8;
+      padding: 0.22rem 0.6rem;
       border-radius: 999px;
-      background: var(--surface-alt);
-      color: var(--text);
     }
-    .social-photo-stage {
-      position: relative;
+    .ig-photo {
       aspect-ratio: 4 / 5;
       background: #181614;
       overflow: hidden;
     }
-    .social-photo-stage img {
+    .ig-photo img {
       inline-size: 100%;
       block-size: 100%;
       object-fit: cover;
       display: block;
-      opacity: 0.88;
     }
-    .social-photo-badge {
-      position: absolute;
-      inset: auto 0.85rem 0.85rem 0.85rem;
-      background: rgba(24, 22, 20, 0.86);
-      color: #f6f3ee;
-      padding: 0.75rem 0.95rem;
-      border-radius: 0.8rem;
-      backdrop-filter: blur(6px);
+    .ig-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.7rem 0.95rem 0.3rem;
+      color: #181614;
     }
-    .social-photo-badge strong {
+    .ig-icons {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .ig-icons svg {
+      inline-size: 1.25rem;
+      block-size: 1.25rem;
       display: block;
-      font-size: 0.96rem;
-      margin-block-end: 0.15rem;
     }
-    .social-photo-badge span {
-      font-size: 0.78rem;
-      color: #d9d3c9;
-    }
-    .social-slide-chip {
-      position: absolute;
-      inset: 0.85rem 0.85rem auto auto;
-      background: rgba(24, 22, 20, 0.78);
-      color: #f6f3ee;
-      font-size: 0.73rem;
+    .ig-slot {
+      font-size: 0.72rem;
       font-weight: 600;
-      padding: 0.25rem 0.6rem;
+      color: #6b645b;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .ig-caption {
+      padding: 0.25rem 0.95rem 1rem;
+      font-size: 0.87rem;
+      line-height: 1.48;
+      color: #24201c;
+    }
+    .ig-caption p {
+      margin: 0 0 0.4rem;
+    }
+    .ig-tags {
+      margin: 0 !important;
+      font-size: 0.76rem;
+      color: #7a7268;
+    }
+
+    /* Unified Swipe Controls Bar */
+    .carousel-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-block-start: 0.75rem;
+    }
+    .carousel-nav-btn {
+      min-block-size: 2.35rem;
+      padding: 0.4rem 0.9rem;
       border-radius: 999px;
+      border: 1px solid rgba(24, 22, 20, 0.16);
+      background: #ffffff;
+      color: #181614;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
     }
-    .social-caption-box {
-      padding: 1rem 1.05rem 1.15rem;
-      font-size: 0.89rem;
-      line-height: 1.5;
-      color: var(--text);
-    }
-    .social-caption-box p {
-      margin-block: 0 0.6rem;
-    }
-    .social-tags {
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-block: 0;
+    .carousel-nav-btn:focus-visible,
+    .demo-carousel-markers button:focus-visible {
+      outline: 2px solid #181614;
+      outline-offset: 2px;
     }
     .demo-carousel-markers {
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 0.35rem;
-      margin-block-top: 0.75rem;
+      gap: 0.25rem;
     }
     .demo-carousel-markers button {
       min-inline-size: 2rem;
@@ -191,15 +226,15 @@
     }
     .demo-carousel-markers button::before {
       content: "";
-      inline-size: 0.55rem;
-      block-size: 0.55rem;
+      inline-size: 0.5rem;
+      block-size: 0.5rem;
       border-radius: 999px;
       border: 1.5px solid #181614;
       background: transparent;
       transition: inline-size 0.18s ease, background-color 0.18s ease;
     }
     .demo-carousel-markers button[aria-current="true"]::before {
-      inline-size: 1.6rem;
+      inline-size: 1.5rem;
       background: #181614;
     }
     .sr-only {
@@ -213,228 +248,232 @@
       white-space: nowrap;
       border: 0;
     }
-    .step-list {
+
+    /* Ultra-Clean 3-Line Rhythm */
+    .mini-rhythm {
       list-style: none;
       padding: 0;
-      margin: 0;
-      display: grid;
-      gap: 0.75rem;
+      margin: 0 0 1.5rem;
+      border-block: 1px solid rgba(24, 22, 20, 0.1);
     }
-    .step-item {
-      background: var(--surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 0.9rem;
-      padding: 0.95rem 1.05rem;
-    }
-    .step-item strong {
-      display: block;
-      font-size: 0.95rem;
-      margin-block-end: 0.2rem;
-    }
-    .step-item p {
-      margin: 0;
+    .mini-rhythm li {
+      display: flex;
+      gap: 0.65rem;
+      align-items: baseline;
+      padding: 0.65rem 0.15rem;
       font-size: 0.86rem;
-      color: var(--muted);
+      color: #3d3832;
+      border-block-end: 1px solid rgba(24, 22, 20, 0.06);
     }
-    .idea-card {
-      background: var(--surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 1rem;
-      padding: 1.15rem;
-      margin-block-end: 0.85rem;
+    .mini-rhythm li:last-child {
+      border-block-end: 0;
+    }
+    .mini-rhythm .num {
+      font-weight: 700;
+      color: #181614;
+      flex-shrink: 0;
+    }
+
+    /* Single Focused Persuasive CTA Card */
+    .close-card {
+      background: #181614;
+      color: #f6f3ee;
+      border-radius: 1.25rem;
+      padding: 1.35rem 1.25rem;
+      text-align: center;
+    }
+    .close-card .eyebrow {
+      color: #d6c7a9;
+      margin-block-end: 0.35rem;
+    }
+    .close-card h2 {
+      font-size: 1.7rem;
+      line-height: 1.12;
+      color: #ffffff;
+      margin: 0 0 0.45rem;
+    }
+    .close-card p {
+      font-size: 0.86rem;
+      line-height: 1.5;
+      color: #d8d1c7;
+      margin: 0 0 1.05rem;
+    }
+    .close-primary-btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      inline-size: 100%;
+      box-sizing: border-box;
+      background: #f6f3ee;
+      color: #181614;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.85rem 1.1rem;
+      border-radius: 999px;
+    }
+    .close-secondary-link {
+      display: inline-block;
+      margin-block-start: 0.85rem;
+      font-size: 0.82rem;
+      color: #d6c7a9;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .quiet-footer {
+      text-align: center;
+      margin-block-start: 1.5rem;
+      font-size: 0.78rem;
+      color: #756e65;
+    }
+    .quiet-footer a {
+      color: #181614;
+      font-weight: 600;
+      text-decoration: none;
     }
   </style>
 </head>
-<body class="editorial-salon">
-  <div class="salon-ribbon">
-    Prepared for <strong>Allicia Johnson</strong> &middot; Jazzy J&#39;s Barbershop &amp; Salon
-  </div>
+<body class="editorial-salon sample-pack-view">
+  <main class="sample-shell">
+    <!-- Instant 2-Second Orientation (Unmistakably a Sample Post Preview) -->
+    <header class="sample-top-intro">
+      <span class="sample-kicker">Sample Social Posts &middot; For Allicia Johnson</span>
+      <h1 class="serif-display">You snap the cuts. We keep the chairs full.</h1>
+      <p>Swipe 3 example posts built for Jazzy J&rsquo;s Facebook &amp; <strong>@jazzyjbarber</strong>.</p>
+    </header>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <span class="serif-display" style="font-size: 1.25rem;">Jazzy J's Sample Pack</span>
-      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
-        <a class="btn-link btn-primary" style="font-size: 0.82rem; padding: 0.45rem 0.85rem;" href="../pricing/">Partner Rates &rarr;</a>
-        
-        <a class="btn-link btn-secondary" style="font-size: 0.82rem; padding: 0.45rem 0.85rem;" href="../onboard/">2-Min Setup</a>
-        
-        <a class="btn-link btn-secondary" style="font-size: 0.82rem; padding: 0.45rem 0.85rem;" href="../index.html">Site Preview &rarr;</a>
-      </div>
-    </div>
-  </header>
-
-  <main class="demo-shell">
-    <section style="margin-block-end: 1.25rem;">
-      <span class="eyebrow">Facebook + Instagram (@jazzyjbarber)</span>
-      <h1 class="serif-display" style="font-size: clamp(2.1rem, 6vw, 2.85rem); margin-block-end: 0.5rem;">
-        Consistent weekly posts built from real shop work.
-      </h1>
-      <p class="hint" style="margin: 0; font-size: 0.93rem;">
-        Swipe below to see 3 example posts rotating your daytime cuts, high-ticket salon &amp; head-spa services, and After-Dark booking rules.
-      </p>
-    </section>
-
-    <!-- Swipeable FB + IG Sample Post Carousel -->
+    <!-- Clean, Unobstructed Instagram/Facebook Post Mockups -->
     <section class="demo-carousel" aria-roledescription="carousel" aria-label="Sample weekly Facebook and Instagram posts">
-      <div class="demo-carousel-bar">
-        <span class="eyebrow" style="margin: 0;">Swipe 3 Weekly Post Pillars</span>
-        <div class="demo-carousel-controls">
-          <button type="button" data-direction="previous" aria-label="Previous sample post">Prev</button>
-          <button type="button" data-direction="next" aria-label="Next sample post">Next</button>
-        </div>
-      </div>
-
       <div class="demo-carousel-track" tabindex="0" role="group" aria-label="Sample posts">
-        <!-- Sample 1: Tuesday Daytime Cuts & 5 Chairs -->
-        <article class="social-mock-card" role="group" aria-roledescription="slide" aria-label="1 of 3" data-marker-name="Go to sample post 1: Daytime Cuts">
-          <div class="social-mock-head">
-            <div class="social-avatar-row">
-              <div class="social-avatar" aria-hidden="true">JJ</div>
+        <!-- Sample 1: Daytime Cuts -->
+        <article class="ig-card" role="group" aria-roledescription="slide" aria-label="1 of 3" data-marker-name="Sample post 1: Daytime Cuts">
+          <div class="ig-head">
+            <div class="ig-user">
+              <div class="ig-avatar" aria-hidden="true">JJ</div>
               <div>
-                <strong style="display:block; line-height:1.15;">jazzyjbarber</strong>
-                <span style="font-size:0.74rem; color:var(--muted);">4603 S 14th St &middot; Abilene, TX</span>
+                <span class="ig-handle">jazzyjbarber</span>
+                <span class="ig-loc">4603 S 14th St &middot; Abilene, TX</span>
               </div>
             </div>
-            <span class="social-channel-pill">Tue &middot; IG + FB</span>
+            <span class="ig-count">Post 1 of 3</span>
           </div>
-          <div class="social-photo-stage">
-            <img src="../static/images/jazzy_hero.jpg" width="1080" height="1350" alt="Grooming stations at Jazzy J's Barbershop and Salon">
-            <span class="social-slide-chip">4:5 Multi-Photo Carousel</span>
-            <div class="social-photo-badge">
-              <strong>$25 Men's Cuts &middot; $20 Kids Cuts (8AM–8PM)</strong>
-              <span> Swap with real fade &amp; lineup photos from your camera roll</span>
+          <div class="ig-photo">
+            <img src="../static/images/jazzy_hero.jpg" width="1080" height="1350" alt="Grooming chairs at Jazzy J's Barbershop and Salon">
+          </div>
+          <div class="ig-actions">
+            <div class="ig-icons" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5s-7-4.5-9-8.8C1.4 8.2 3.7 4.5 7.4 4.5c2 0 3.5 1 4.6 2.5 1.1-1.5 2.6-2.5 4.6-2.5 3.7 0 6 3.7 4.4 7.2-2 4.3-9 8.8-9 8.8Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.2-4.1A8.5 8.5 0 1 1 20 11.5Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z"/></svg>
             </div>
+            <span class="ig-slot">Tue &middot; IG + FB</span>
           </div>
-          <div class="social-caption-box">
+          <div class="ig-caption">
             <p>
-              <strong>jazzyjbarber</strong> Fresh out the chair on South 14th! Walk right in between <strong>8:00 AM and 8:00 PM</strong> or tap the link in our bio to lock in your spot directly with Allicia, Novi, Damien, Isaiah, or Michael.
+              <strong>jazzyjbarber</strong> Fresh out the chair on South 14th. Walk right in <strong>8AM&ndash;8PM</strong> or tap bio to book Allicia, Novi, Damien, Isaiah, or Michael. $25 Men&rsquo;s &middot; $35 Cut &amp; Beard &middot; $20 Kids.
             </p>
-            <p>
-              $25 Men's Cut &middot; $35 Cut &amp; Beard &middot; $20 Kids Cut &middot; Complimentary trimmer brow clean-up on request.
-            </p>
-            <p class="social-tags">#AbileneTX #AbileneBarber #JazzyJs #South14th #DyessAFB #AbileneKidsCuts</p>
+            <p class="ig-tags">#AbileneTX #AbileneBarber #JazzyJs #DyessAFB</p>
           </div>
         </article>
 
-        <!-- Sample 2: Friday High-Ticket Head Spa & Braids -->
-        <article class="social-mock-card" role="group" aria-roledescription="slide" aria-label="2 of 3" data-marker-name="Go to sample post 2: Head Spa and Braids">
-          <div class="social-mock-head">
-            <div class="social-avatar-row">
-              <div class="social-avatar" aria-hidden="true">JJ</div>
+        <!-- Sample 2: High-Ticket Head Spa & Braids -->
+        <article class="ig-card" role="group" aria-roledescription="slide" aria-label="2 of 3" data-marker-name="Sample post 2: Head Spa and Braids">
+          <div class="ig-head">
+            <div class="ig-user">
+              <div class="ig-avatar" aria-hidden="true">JJ</div>
               <div>
-                <strong style="display:block; line-height:1.15;">Jazzy J's Barbershop &amp; Salon</strong>
-                <span style="font-size:0.74rem; color:var(--muted);">Facebook + Instagram Carousel</span>
+                <span class="ig-handle">jazzyjbarber</span>
+                <span class="ig-loc">Head Spa &amp; Salon &middot; Abilene</span>
               </div>
             </div>
-            <span class="social-channel-pill">Fri &middot; IG + FB</span>
+            <span class="ig-count">Post 2 of 3</span>
           </div>
-          <div class="social-photo-stage">
-            <img src="../static/images/jazzy_headspa.jpg" width="1080" height="1350" loading="lazy" alt="Botanical steam head spa basin and scalp ritual">
-            <span class="social-slide-chip">High-Ticket Spotlight</span>
-            <div class="social-photo-badge">
-              <strong>$60 Botanical Steam Head Spa &amp; Braids</strong>
-              <span> Spotlights Head Spa, Silkpress ($125+), Loc Retwists ($85+) &amp; Boho Braids</span>
+          <div class="ig-photo">
+            <img src="../static/images/jazzy_headspa.jpg" width="1080" height="1350" loading="lazy" alt="Botanical steam head spa basin">
+          </div>
+          <div class="ig-actions">
+            <div class="ig-icons" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5s-7-4.5-9-8.8C1.4 8.2 3.7 4.5 7.4 4.5c2 0 3.5 1 4.6 2.5 1.1-1.5 2.6-2.5 4.6-2.5 3.7 0 6 3.7 4.4 7.2-2 4.3-9 8.8-9 8.8Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.2-4.1A8.5 8.5 0 1 1 20 11.5Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z"/></svg>
             </div>
+            <span class="ig-slot">Fri &middot; High-Ticket</span>
           </div>
-          <div class="social-caption-box">
+          <div class="ig-caption">
             <p>
-              <strong>jazzyjbarber</strong> Ready to reset after a long week? Treat your scalp and crown to our 60-minute <strong>Botanical Steam Head Spa ($60)</strong>—warm aromatic steam, scalp exfoliation, tension massage, and deep conditioning.
+              <strong>jazzyjbarber</strong> Reset your week with our 60-min <strong>Botanical Steam Head Spa ($60)</strong> &mdash; warm aromatic steam, scalp massage &amp; deep conditioning. Also booking Silkpress ($125+), Locs &amp; Boho Braids.
             </p>
-            <p>
-              Also booking Starter Locs, Retwists ($85+), Silkpress ($125+), and Box &amp; Boho Braids at 4603 S 14th St. Reserve your chair at the link in bio.
-            </p>
-            <p class="social-tags">#AbileneHeadSpa #AbileneSalon #AbileneBraids #AbileneLocs #SilkpressAbilene #JazzyJs</p>
+            <p class="ig-tags">#AbileneHeadSpa #AbileneBraids #AbileneSalon #JazzyJs</p>
           </div>
         </article>
 
-        <!-- Sample 3: Sunday After-Dark Shift Crew -->
-        <article class="social-mock-card" role="group" aria-roledescription="slide" aria-label="3 of 3" data-marker-name="Go to sample post 3: Jazzy J After Dark">
-          <div class="social-mock-head">
-            <div class="social-avatar-row">
-              <div class="social-avatar" aria-hidden="true">JJ</div>
+        <!-- Sample 3: Jazzy J After Dark -->
+        <article class="ig-card" role="group" aria-roledescription="slide" aria-label="3 of 3" data-marker-name="Sample post 3: Jazzy J After Dark">
+          <div class="ig-head">
+            <div class="ig-user">
+              <div class="ig-avatar" aria-hidden="true">JJ</div>
               <div>
-                <strong style="display:block; line-height:1.15;">jazzyjbarber</strong>
-                <span style="font-size:0.74rem; color:var(--muted);">Featured on KTXS News</span>
+                <span class="ig-handle">jazzyjbarber</span>
+                <span class="ig-loc">Jazzy J After Dark &middot; 8PM&ndash;8AM</span>
               </div>
             </div>
-            <span class="social-channel-pill">Sun &middot; IG + FB</span>
+            <span class="ig-count">Post 3 of 3</span>
           </div>
-          <div class="social-photo-stage">
+          <div class="ig-photo">
             <img src="../static/images/jazzy_hero.jpg" width="1080" height="1350" loading="lazy" alt="Overnight appointment chair at Jazzy J's">
-            <span class="social-slide-chip">8PM–8AM Rules Clear</span>
-            <div class="social-photo-badge">
-              <strong>Jazzy J After Dark (8:00 PM – 8:00 AM)</strong>
-              <span> Strictly 24-hr advance online booking + prepayment (no walk-ins)</span>
-            </div>
           </div>
-          <div class="social-caption-box">
+          <div class="ig-actions">
+            <div class="ig-icons" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5s-7-4.5-9-8.8C1.4 8.2 3.7 4.5 7.4 4.5c2 0 3.5 1 4.6 2.5 1.1-1.5 2.6-2.5 4.6-2.5 3.7 0 6 3.7 4.4 7.2-2 4.3-9 8.8-9 8.8Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.2-4.1A8.5 8.5 0 1 1 20 11.5Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z"/></svg>
+            </div>
+            <span class="ig-slot">Sun &middot; After Dark</span>
+          </div>
+          <div class="ig-caption">
             <p>
-              <strong>jazzyjbarber</strong> Working nights at Dyess AFB, Hendrick Health, or late shifts around Abilene? <strong>Jazzy J After Dark (8:00 PM – 8:00 AM)</strong> has you covered.
+              <strong>jazzyjbarber</strong> Night shift at Dyess AFB or Hendrick Health? <strong>Jazzy J After Dark (8PM&ndash;8AM)</strong> is open <strong>strictly by advance online appointment &amp; prepayment</strong> (24 hrs ahead &mdash; no walk-ins).
             </p>
-            <p>
-              Overnight hours are <strong>strictly by advance online appointment &amp; prepayment</strong> (booked 24 hrs ahead—no overnight walk-ins). $40 After Dark Men's Cut &middot; $55 Cut &amp; Beard &middot; Braids &amp; Locs available.
-            </p>
-            <p class="social-tags">#DyessAFB #HendrickHealth #AbileneNightShift #JazzyJAfterDark #AbileneBarber</p>
+            <p class="ig-tags">#DyessAFB #HendrickHealth #JazzyJAfterDark #AbileneTX</p>
           </div>
         </article>
       </div>
 
       <p class="sr-only" role="status" aria-live="polite"></p>
-      <nav class="demo-carousel-markers" aria-label="Choose a sample post"></nav>
-    </section>
-
-    <!-- Simple 3-Step Workflow -->
-    <section style="margin-block-end: 2.25rem;">
-      <span class="eyebrow">Pilot #1 Partner Options &middot; $99/mo Social or $200/mo Everything</span>
-      <h2 class="serif-display" style="font-size: 1.75rem; margin-block-end: 0.85rem;">How weekly posting works</h2>
-      <ul class="step-list">
-        <li class="step-item">
-          <strong>1. Drop raw phone pictures anytime</strong>
-          <p>Toss haircut, braid, loc, or head-spa snapshots into one shared Google folder (or text them over). Let us know which barber did the cut and we'll shout out their chair.</p>
-        </li>
-        <li class="step-item">
-          <strong>2. Posted for you every Tuesday &amp; Friday (4-hr preview first)</strong>
-          <p>Jennifer and I brighten and crop the photos into clean 4:5 posts &amp; swipe carousels, write captions linking straight to your Square booking page, and send a 4-hour preview before anything goes live.</p>
-        </li>
-        <li class="step-item">
-          <strong>3. Choose $99/mo Social Starter or $200/mo Complete Everything</strong>
-          <p>At-cost Pilot #1 pricing in exchange for letting us showcase Jazzy J's in our local Abilene portfolio. Zero contracts &mdash; switch, pause, or cancel anytime.</p>
-        </li>
-      </ul>
-      <div class="btn-row" style="margin-block-top: 1rem;">
-        <a class="btn-link btn-primary" href="../pricing/">Compare $99/mo vs. $200/mo Everything &rarr;</a>
+      <div class="carousel-nav-row">
+        <button type="button" class="carousel-nav-btn" data-direction="previous" aria-label="Previous sample post">&larr; Prev</button>
+        <nav class="demo-carousel-markers" aria-label="Choose a sample post"></nav>
+        <button type="button" class="carousel-nav-btn" data-direction="next" aria-label="Next sample post">Next &rarr;</button>
       </div>
     </section>
 
-    <!-- "More Ideas" Bonus & Everything Plan -->
-    <section>
-      <span class="eyebrow">Included Free Inside the $200/mo Everything Plan</span>
-      <h2 class="serif-display" style="font-size: 1.75rem; margin-block-end: 0.85rem;">Or unlock the entire system for $200/mo</h2>
+    <!-- Ultra-Short 3-Line How It Works -->
+    <ul class="mini-rhythm" aria-label="How weekly posting works">
+      <li><span class="num">1.</span><span><strong>Snap raw phone photos</strong> &mdash; real cuts replace these samples (zero video).</span></li>
+      <li><span class="num">2.</span><span><strong>Quick phone preview</strong> &mdash; approve every post before it publishes.</span></li>
+      <li><span class="num">3.</span><span><strong>Zero contracts</strong> &mdash; plugs right into your current Square link.</span></li>
+    </ul>
 
-      <div class="idea-card" style="background: #181614; color: #f6f3ee;">
-        <span class="eyebrow" style="color: #c9c3ba;">Included Free on $200/mo Everything (Normally $999 + $59/mo)</span>
-        <h3 class="serif-display" style="font-size: 1.55rem; color: #f6f3ee; margin-block-end: 0.35rem;">Custom 5-Chair Jazzy J Website</h3>
-        <p style="font-size: 0.88rem; color: #d9d3c9; margin-block-end: 1rem;">
-          Not required on $99/mo (we plug straight into your current Square link). On the $200/mo Everything Plan, your dedicated 5-chair website &amp; hosting are included at $0 extra.
-        </p>
-        <a class="btn-link" style="background: #f6f3ee; color: #181614; font-weight: 600;" href="../index.html">Preview Custom Website Mockup &rarr;</a>
-      </div>
-
-      <div class="idea-card" style="margin-block-end: 0;">
-        <h3 style="font-size: 1rem; margin-block-end: 0.25rem;">Also Included on $200/mo: Google Maps, 24/7 Voice AI, Auto Reviews &amp; 2 NFC Stands</h3>
-        <p class="hint" style="margin: 0; font-size: 0.86rem;">
-          Normally $599/mo retail &mdash; includes weekly Google Maps posts, 24/7 missed-call text-backs, automatic 4–5 star review replies, Square receipt review invites, client win-backs, and 2 physical Tap-to-Review counter stands ($0 setup fee).
-        </p>
-      </div>
+    <!-- Single Clean Persuasive Next Step -->
+    <section class="close-card">
+      <span class="eyebrow">Pilot #1 Partner Offer &middot; Month-to-Month</span>
+      <h2 class="serif-display">$99/mo Social &mdash; or $200/mo Everything.</h2>
+      <p>
+        $200/mo unlocks our full $599/mo system + your custom 5-chair website free ($999 value), Google Maps, 24/7 missed-call text-back &amp; review replies.
+      </p>
+      <a class="close-primary-btn" href="../pricing/">
+        See Simple $99 vs. $200 Options &rarr;
+      </a>
+      <a class="close-secondary-link" href="../index.html">
+        Preview optional 5-chair website mockup &rarr;
+      </a>
     </section>
+
+    <footer class="quiet-footer">
+      White Digital Group &middot; Courtland &amp; Jennifer White &middot; Abilene, TX<br>
+      <a href="mailto:courtlandsw@gmail.com">courtlandsw@gmail.com</a>
+    </footer>
   </main>
-
-  <footer class="corp-footer">
-    <div class="corp-footer-inner">
-      <div><strong>White Digital Group</strong> &middot; Jennifer &amp; Courtland White &middot; Abilene, TX</div>
-      <div><a href="mailto:courtlandsw@gmail.com" style="font-weight:600;">courtlandsw@gmail.com</a></div>
-    </div>
-  </footer>
 
   <script type="module">
     const carousel = document.querySelector(".demo-carousel");
@@ -583,7 +622,7 @@
         applyParkingState(idx, !hasInitialized ? false : !hasQueued);
 
         if (hasInitialized && idx !== settledIdx && statusEl) {
-          statusEl.textContent = `Slide ${idx + 1} of ${slides.length}`;
+          statusEl.textContent = `Post ${idx + 1} of ${slides.length}`;
         }
         settledIdx = idx;
         hasInitialized = true;
