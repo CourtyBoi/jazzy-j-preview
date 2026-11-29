@@ -10,17 +10,49 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../static/styles.css">
+  <style>
+    .jazzy-two-tier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 20.5rem), 1fr));
+      gap: 1.5rem;
+      max-inline-size: 56rem;
+      margin-inline: auto;
+      align-items: stretch;
+    }
+    .jazzy-two-tier-grid > article {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .value-callout-strip {
+      max-inline-size: 56rem;
+      margin: 1.35rem auto 0;
+      padding: 0.95rem 1.2rem;
+      border-radius: 0.95rem;
+      border: 1px solid var(--border-subtle);
+      background: #ffffff;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+    }
+  </style>
 </head>
 <body class="editorial-salon">
   <div class="salon-ribbon">
-    Founding Portfolio Partner Rate Sheet Prepared for <strong>Allicia Johnson</strong> &middot; Jazzy J&#39;s Barbershop &amp; Salon
+    Exclusive Pilot #1 Partner Offer Prepared for <strong>Allicia Johnson</strong> &middot; Jazzy J&#39;s Barbershop &amp; Salon
   </div>
 
   <header class="site-header">
     <div class="header-inner">
-      <span class="serif-display" style="font-size: 1.25rem;">White Digital Group &middot; Partner Rates</span>
+      <span class="serif-display" style="font-size: 1.25rem;">White Digital Group &middot; Pilot #1 Offer</span>
       <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
         <a class="btn-link btn-secondary" style="font-size: 0.82rem; padding: 0.45rem 0.85rem;" href="../demo/">&larr; Sample Posts</a>
+        
+        <a class="btn-link btn-secondary" style="font-size: 0.82rem; padding: 0.45rem 0.85rem;" href="../onboard/">2-Min Setup</a>
+        
         <a class="btn-link btn-secondary" style="font-size: 0.82rem; padding: 0.45rem 0.85rem;" href="../index.html">Site Mockup &rarr;</a>
       </div>
     </div>
@@ -29,217 +61,173 @@
   <main class="container-wide" style="padding-block-end: 3.5rem;">
     <section id="packages" class="section-block" style="padding-block-start: 2.25rem;">
       <div class="section-head-centered">
-        <span class="badge founding-pill">Founding Portfolio Partner &middot; Over 50% Off Standard Rates</span>
+        <span class="badge founding-pill">Founding Flagship Partner #1 &middot; Up to 67% Off Retail</span>
         <h1 class="serif-display" style="font-size: clamp(2.2rem, 5vw, 3.35rem); margin-block: 0.75rem 0.5rem;">
-          Simple month-to-month service levels.
+          Two simple month-to-month options.
         </h1>
-        <p class="hint" style="max-inline-size: 52ch; margin-inline: auto;">
-          Zero contracts—cancel, pause, or step up anytime. Every level works with your current Square booking link at $0 extra.
+        <p class="hint" style="max-inline-size: 56ch; margin-inline: auto;">
+          Because Jazzy J&rsquo;s is our #1 Abilene flagship showcase, we&rsquo;re offering at-cost Partner pricing in exchange for letting us feature your shop&rsquo;s real results in our portfolio. Zero contracts &mdash; cancel, pause, or switch anytime.
         </p>
       </div>
 
-      <div class="pricing-subgrid">
-        
+      <div class="jazzy-two-tier-grid">
+        <!-- Option 1: $99/mo Social Starter -->
+        <article class="card">
+          <div>
+            <header>
+              <div class="tier-card-toprow">
+                <span class="badge">Social Starter</span>
+                <span class="tier-level-tag">Option 1</span>
+              </div>
+              <h2 style="font-size: 1.45rem; margin-block: 0.75rem 0.15rem;">Facebook &amp; Instagram Posts</h2>
+              <p class="tier-subtitle">Consistent weekly posts built from raw shop photos, linking straight to your current Square page.</p>
+
+              <div class="price-big">
+                <span class="price-strike" aria-label="Standard rate $249">$249</span>
+                <span>$99</span>
+                <small>/ mo</small>
+              </div>
+              <p class="roi-payback-line">
+                Save $150/mo &middot; $0 setup fee &middot; Month-to-month
+              </p>
+            </header>
+
+            <ul class="feature-list">
+              <li><strong>2 Channels:</strong> Facebook Page + <strong>@jazzyjbarber</strong> Instagram</li>
+              <li><strong>2 Custom 4:5 Photo Posts / Week</strong> cropped &amp; brightened from raw phone photos</li>
+              <li><strong>5-Chair Barber Credit Folder:</strong> Automatic chair shout-outs for Allicia, Novi, Damien, Isaiah &amp; Michael</li>
+              <li><strong>4-Hour Phone Preview:</strong> Review every caption &amp; photo before anything posts</li>
+              <li><strong>Daytime vs. After-Dark Rules Locked In:</strong> Never invites overnight walk-ins</li>
+              <li><strong>Works With Your Current Square Link ($0):</strong> No website rebuild required</li>
+            </ul>
+          </div>
+
+          <footer style="margin-block-start: 1.25rem;">
+            <a
+              class="btn-link btn-secondary"
+              style="inline-size: 100%; justify-content: center; text-align: center;"
+              href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20start%20Option%201%20(%2499%2Fmo)&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20start%20Option%201%20(%2499%2Fmo%20Facebook%20%2B%20Instagram)%20for%20Jazzy%20J%27s!%20Send%20over%20the%20setup%20link."
+            >
+              Start Option 1 ($99/mo) &rarr;
+            </a>
+          </footer>
+        </article>
+
+        <!-- Option 2: $200/mo Everything (Flagship Case Study Deal) -->
         <article class="card tier-card-carbon">
-          <header>
-            <div class="tier-card-toprow">
-              <span class="badge">Recommended Start</span>
-              <span class="tier-level-tag">Level 1</span>
-            </div>
-            <h2 style="font-size: 1.35rem; margin-block: 0.75rem 0.15rem;">Foundation</h2>
-            <p class="tier-subtitle">Social &amp; Maps Presence</p>
+          <div>
+            <header>
+              <div class="tier-card-toprow">
+                <span class="badge">&#9733; Everything Included &middot; Pilot #1 Deal</span>
+                <span class="tier-level-tag">Option 2</span>
+              </div>
+              <h2 style="font-size: 1.45rem; margin-block: 0.75rem 0.15rem;">The Complete Everything System</h2>
+              <p class="tier-subtitle">Every single tool we build &mdash; custom website, Google Maps, 24/7 Missed-Call AI, reviews &amp; counter stands &mdash; at our at-cost portfolio rate.</p>
 
-            <div class="price-big">
-              <span class="price-strike" aria-label="Standard rate $249">$249</span>
-              <span>$99</span>
-              <small>/ mo</small>
-            </div>
-            <p class="roi-payback-line">
-              Save $150/mo &middot; $0 setup fee
-            </p>
-          </header>
+              <div class="price-big">
+                <span class="price-strike" aria-label="Standard rate $599">$599</span>
+                <span>$200</span>
+                <small>/ mo</small>
+              </div>
+              <p class="roi-payback-line">
+                Save $399/mo + FREE $999 Website &middot; $0 setup fee
+              </p>
+            </header>
 
-          <ul class="feature-list">
-            
-            <li>2 channels (Facebook, Instagram, or Google Maps)</li>
-            
-            <li>2 custom 4:5 photo posts every week</li>
-            
-            <li>1-tap phone link for staff photos (no logins)</li>
-            
-            <li>4-hour text preview before anything posts</li>
-            
-            <li>Uses your current website ($399 optional site build)</li>
-            
-          </ul>
+            <ul class="feature-list">
+              <li><strong>Everything in Option 1</strong>, stepped up to <strong>3–4 weekly posts + multi-photo carousels</strong></li>
+              <li><strong>Custom 5-Chair Jazzy J Website Included ($0):</strong> Normally $999 build + $59/mo hosting &mdash; <a href="../index.html" style="color: inherit; text-decoration: underline;">preview live mockup</a></li>
+              <li><strong>Google Maps / GBP Weekly Revival:</strong> Geo-tagged photos &amp; SEO updates to climb Abilene local search</li>
+              <li><strong>24/7 AI Missed-Call Receptionist + Text-Back:</strong> Texts missed callers your Square booking link in seconds (with strict After-Dark rules)</li>
+              <li><strong>Automatic 4–5&#9733; Google Review &amp; DM Replies:</strong> Instant professional replies; any 1–3&#9733; alert held privately for you</li>
+              <li><strong>Square Receipt Review Invites + Client Win-Backs:</strong> Automatically turns happy chairs into 5-star Google reviews &amp; repeat bookings</li>
+              <li><strong>2 Free Tap-to-Review Counter NFC + QR Stands ($0):</strong> Ready for front checkout &amp; Allicia&rsquo;s station (normally $70)</li>
+            </ul>
+          </div>
 
-          <footer>
+          <footer style="margin-block-start: 1.25rem;">
             <a
               class="btn-link btn-carbon-invert"
               style="inline-size: 100%; justify-content: center; text-align: center;"
-              href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20start%20Level%201%20(Foundation)&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20start%20Level%201%20(Foundation%20-%20%2499%2Fmo)%20for%20Jazzy%20J%27s!%20Send%20over%20the%20setup%20link."
+              href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20do%20the%20%24200%2Fmo%20Everything%20Plan&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20go%20with%20Option%202%20(%24200%2Fmo%20Everything%20Plan)%20for%20Jazzy%20J%27s!%20Let%27s%20get%20everything%20set%20up."
             >
-              Start Level 1 ($99/mo) &rarr;
+              Start Everything Plan ($200/mo) &rarr;
             </a>
           </footer>
         </article>
-        
-        <article class="card ">
-          <header>
-            <div class="tier-card-toprow">
-              <span class="badge">Most Popular</span>
-              <span class="tier-level-tag">Level 2</span>
-            </div>
-            <h2 style="font-size: 1.35rem; margin-block: 0.75rem 0.15rem;">Growth + Voice</h2>
-            <p class="tier-subtitle">24/7 AI Receptionist &amp; Reviews</p>
+      </div>
 
-            <div class="price-big">
-              <span class="price-strike" aria-label="Standard rate $399">$399</span>
-              <span>$199</span>
-              <small>/ mo</small>
-            </div>
-            <p class="roi-payback-line">
-              Save $200/mo &middot; +$49 one-time line setup
-            </p>
-          </header>
-
-          <ul class="feature-list">
-            
-            <li>3 channels (Google Maps + Instagram + Facebook)</li>
-            
-            <li>3 weekly posts + Multi-Slide Photo Carousels</li>
-            
-            <li>24/7 AI answers missed calls &amp; texts booking links</li>
-            
-            <li>Automatic 4–5★ Google &amp; Facebook review replies</li>
-            
-            <li>Keep your site ($0) or get a $0-down custom site</li>
-            
-          </ul>
-
-          <footer>
-            <a
-              class="btn-link btn-secondary"
-              style="inline-size: 100%; justify-content: center; text-align: center;"
-              href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20start%20Level%202%20(Growth%20%2B%20Voice)&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20start%20Level%202%20(Growth%20%2B%20Voice%20-%20%24199%2Fmo)%20for%20Jazzy%20J%27s!%20Send%20over%20the%20setup%20link."
-            >
-              Start Level 2 ($199/mo) &rarr;
-            </a>
-          </footer>
-        </article>
-        
-        <article class="card ">
-          <header>
-            <div class="tier-card-toprow">
-              <span class="badge">Full Automation</span>
-              <span class="tier-level-tag">Level 3</span>
-            </div>
-            <h2 style="font-size: 1.35rem; margin-block: 0.75rem 0.15rem;">Autopilot</h2>
-            <p class="tier-subtitle">Reviews &amp; Repeat Bookings</p>
-
-            <div class="price-big">
-              <span class="price-strike" aria-label="Standard rate $599">$599</span>
-              <span>$299</span>
-              <small>/ mo</small>
-            </div>
-            <p class="roi-payback-line">
-              Save $300/mo &middot; +$49 one-time line setup
-            </p>
-          </header>
-
-          <ul class="feature-list">
-            
-            <li>4 channels (Google Maps + IG + FB + LinkedIn)</li>
-            
-            <li>4 weekly posts &amp; Multi-Slide Photo Carousels</li>
-            
-            <li>Auto-sends Google review invites from POS receipts</li>
-            
-            <li>Win-back texts &amp; emails to past customers</li>
-            
-            <li>2 tap-to-review counter stands + optional $0-down site</li>
-            
-          </ul>
-
-          <footer>
-            <a
-              class="btn-link btn-secondary"
-              style="inline-size: 100%; justify-content: center; text-align: center;"
-              href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20start%20Level%203%20(Autopilot)&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20start%20Level%203%20(Autopilot%20-%20%24299%2Fmo)%20for%20Jazzy%20J%27s!%20Send%20over%20the%20setup%20link."
-            >
-              Start Level 3 ($299/mo) &rarr;
-            </a>
-          </footer>
-        </article>
-        
+      <div class="value-callout-strip">
+        <div>
+          <strong>Why is Option 2 only $101 more than Option 1?</strong>
+          <span class="hint"> Because we want Jazzy J&rsquo;s to be our flagship all-in Abilene case study, $200/mo strictly covers our software &amp; AI operating costs while you get our full $599/mo + $999 website package.</span>
+        </div>
       </div>
 
       <div class="risk-reversal-strip" aria-label="Guarantees">
         <div class="risk-pillar">
-          <strong>Keep Your Current Square Link ($0)</strong>
-          <span class="hint">No website rebuild required to start Level 1.</span>
-        </div>
-        <div class="risk-pillar">
-          <strong>Month-to-Month &middot; Cancel Anytime</strong>
-          <span class="hint">Start at Level 1 ($99/mo) and upgrade or pause anytime.</span>
+          <strong>$0 Setup Fee &middot; Zero Contracts</strong>
+          <span class="hint">Month-to-month &mdash; switch between $99 and $200, pause, or cancel anytime.</span>
         </div>
         <div class="risk-pillar">
           <strong>4-Hour Preview Before Posting</strong>
-          <span class="hint">Review every weekly post on your phone before it goes live.</span>
+          <span class="hint">Review every weekly post on your phone before anything goes live.</span>
+        </div>
+        <div class="risk-pillar">
+          <strong>Free Week 1 Preview First</strong>
+          <span class="hint">See your real Week 1 posts built from your shop photos before recurring billing starts.</span>
         </div>
       </div>
 
-      <div class="clean-accordion" aria-label="Detailed Plan Comparisons & Common Questions">
+      <div class="clean-accordion" aria-label="Detailed Plan Comparison & Common Questions">
         <details>
-          <summary>Compare all 3 levels side-by-side</summary>
+          <summary>Compare Option 1 ($99/mo) vs. Option 2 Everything ($200/mo)</summary>
           <div class="accordion-body">
             <div tabindex="0" role="region" aria-labelledby="compare-caption" class="table-wrapper">
-              <table style="--label-2: 'Level 1 · Foundation ($99/mo)'; --label-3: 'Level 2 · Growth + Voice ($199/mo)'; --label-4: 'Level 3 · Autopilot ($299/mo)';">
-                <caption id="compare-caption">Founding Partner Side-by-Side Deliverable Matrix</caption>
+              <table style="--label-2: 'Option 1 · Social Starter ($99/mo)'; --label-3: 'Option 2 · Everything ($200/mo)';">
+                <caption id="compare-caption">Jazzy J Founding Partner Side-by-Side Comparison</caption>
                 <thead>
                   <tr>
                     <th scope="col">Deliverable</th>
-                    <th scope="col">Level 1 &middot; $99/mo</th>
-                    <th scope="col">Level 2 &middot; $199/mo</th>
-                    <th scope="col">Level 3 &middot; $299/mo</th>
+                    <th scope="col">Option 1 &middot; $99/mo</th>
+                    <th scope="col">Option 2 &middot; $200/mo (Everything)</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <th scope="row">Works With Existing Square Link</th>
-                    <td><strong>Included ($0)</strong></td>
-                    <td><strong>Included ($0)</strong></td>
-                    <td><strong>Included ($0)</strong></td>
+                    <th scope="row">Facebook + Instagram (@jazzyjbarber)</th>
+                    <td><strong>2 Photo Posts / Week</strong></td>
+                    <td><strong>3–4 Posts / Week + Carousels</strong></td>
                   </tr>
                   <tr>
-                    <th scope="row">Connected Channels</th>
-                    <td><strong>2 (Facebook + Instagram)</strong></td>
-                    <td><strong>3 (+ Google Maps)</strong></td>
-                    <td><strong>4 Channels</strong></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Done-For-You Weekly Posts</th>
-                    <td><strong>2 / Week</strong></td>
-                    <td><strong>3 / Week + Carousels</strong></td>
-                    <td><strong>4 / Week + Carousels</strong></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">24/7 Missed-Call Receptionist + Text-Back</th>
-                    <td>&mdash;</td>
-                    <td><strong>Included (+$49 setup)</strong></td>
-                    <td><strong>Included (+$49 setup)</strong></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">4–5&#9733; Review &amp; DM Auto-Replies</th>
+                    <th scope="row">Google Maps / GBP Weekly Posts &amp; SEO</th>
                     <td>&mdash;</td>
                     <td><strong>Included</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Custom 5-Chair Jazzy J Website (Normally $999)</th>
+                    <td>Uses current Square link ($0)</td>
+                    <td><strong>Included FREE ($0 build &amp; hosting)</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">24/7 AI Missed-Call Receptionist + Text-Back</th>
+                    <td>&mdash;</td>
+                    <td><strong>Included ($0 setup fee)</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Automatic 4–5&#9733; Google Review &amp; DM Replies</th>
+                    <td>&mdash;</td>
                     <td><strong>Included</strong></td>
                   </tr>
                   <tr>
-                    <th scope="row">Square Receipt Review Invites &amp; Win-Backs</th>
+                    <th scope="row">Square Receipt Review Invites &amp; Client Win-Backs</th>
                     <td>&mdash;</td>
-                    <td>&mdash;</td>
-                    <td><strong>Included + 2 NFC Stands</strong></td>
+                    <td><strong>Included</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">2 Acrylic Tap-to-Review NFC + QR Counter Stands</th>
+                    <td>Free printable QRs included</td>
+                    <td><strong>2 Physical NFC Stands Included ($0)</strong></td>
                   </tr>
                 </tbody>
               </table>
@@ -252,152 +240,22 @@
           <div class="accordion-body faq-compact-grid">
             <div>
               <strong>Do I ever share my Facebook or Instagram password?</strong>
-              <p class="hint">Never. You tap one secure authorization link on your phone to connect Jazzy J's Facebook Page and @jazzyjbarber.</p>
+              <p class="hint">Never. You tap one secure authorization link on your phone to connect Jazzy J&rsquo;s Facebook Page and @jazzyjbarber.</p>
             </div>
             <div>
               <strong>How do my barbers and I send photos?</strong>
-              <p class="hint">Drop raw smartphone photos into your shared Google folder (subfolders for Allicia, Novi, Damien, Isaiah &amp; Michael) or text them straight over—zero video shooting or editing needed.</p>
+              <p class="hint">Drop raw smartphone photos into your shared Google folder (subfolders for Allicia, Novi, Damien, Isaiah &amp; Michael) or text them straight over &mdash; zero video shooting or editing needed.</p>
             </div>
             <div>
               <strong>Will After-Dark (8PM–8AM) rules stay clear?</strong>
               <p class="hint">100%. Daytime (8AM–8PM) welcomes walk-ins &amp; bookings; After-Dark (8PM–8AM) strictly states advance online booking + prepayment only.</p>
             </div>
             <div>
-              <strong>Can I start at Level 1 and add extras later?</strong>
-              <p class="hint">Yes. Start on Level 1 ($99/mo) today, and bolt on Google Maps, NFC review stands, Post Boosts, or the custom website anytime.</p>
+              <strong>Can I start at $99/mo or jump straight into $200/mo?</strong>
+              <p class="hint">Either one! You can start with the full $200/mo Everything system right away (and drop to $99/mo anytime), or start at $99/mo and step up whenever you&rsquo;re ready.</p>
             </div>
           </div>
         </details>
-      </div>
-    </section>
-
-    <section id="addons" class="section-block">
-      <div class="section-head-centered">
-        <span class="eyebrow">Optional A-La-Carte Menu</span>
-        <h2 class="serif-display" style="font-size: clamp(1.85rem, 4vw, 2.5rem);">Add extras only if you want them.</h2>
-      </div>
-
-      <div class="addon-tracks-wrapper">
-        <div class="addon-track-block">
-          <span class="eyebrow">One-Time Projects &amp; Shop Hardware</span>
-          <div class="compact-addon-grid">
-            
-            <article class="card addon-card-compact">
-              <div>
-                <div class="addon-top-line">
-                  <h3>Custom Website Build</h3>
-                  <strong class="addon-price-pill">
-                    
-                    <span class="addon-strike">$999</span>
-                    
-                    $399
-                  </strong>
-                </div>
-                <p class="hint">Fast, mobile-ready conversion website wired to your booking link ($0 down on full-price Growth &amp; Autopilot).</p>
-              </div>
-              
-              <a class="btn-link btn-secondary btn-compact" href="../index.html">Preview Jazzy J Website Mockup &rarr;</a>
-              
-            </article>
-            
-            <article class="card addon-card-compact">
-              <div>
-                <div class="addon-top-line">
-                  <h3>Google Maps Profile Overhaul</h3>
-                  <strong class="addon-price-pill">
-                    
-                    <span class="addon-strike">$249</span>
-                    
-                    $125
-                  </strong>
-                </div>
-                <p class="hint">Complete category, service menu, and local SEO tune-up for higher Map Pack rankings.</p>
-              </div>
-              
-            </article>
-            
-            <article class="card addon-card-compact">
-              <div>
-                <div class="addon-top-line">
-                  <h3>Local (325) Texting Line Setup</h3>
-                  <strong class="addon-price-pill">
-                    
-                    $49
-                  </strong>
-                </div>
-                <p class="hint">One-time carrier registration and local Texas number for AI missed-call text-backs.</p>
-              </div>
-              
-            </article>
-            
-            <article class="card addon-card-compact">
-              <div>
-                <div class="addon-top-line">
-                  <h3>Tap-to-Review Counter Stand</h3>
-                  <strong class="addon-price-pill">
-                    
-                    <span class="addon-strike">$35</span>
-                    
-                    $25/ea
-                  </strong>
-                </div>
-                <p class="hint">Customers tap their phone at checkout to leave a 5-star Google review (2 free on Autopilot).</p>
-              </div>
-              
-            </article>
-            
-          </div>
-        </div>
-
-        <div class="addon-track-block" style="margin-block-top: 2rem;">
-          <span class="eyebrow">Optional Monthly Accelerators</span>
-          <div class="compact-addon-grid">
-            
-            <article class="card addon-card-compact">
-              <div>
-                <div class="addon-top-line">
-                  <h3>AI Sync &amp; Edge Cloud Care</h3>
-                  <strong class="addon-price-pill">
-                    
-                    <span class="addon-strike">$59</span>
-                    
-                    +$29/mo
-                  </strong>
-                </div>
-                <p class="hint">Cloudflare hosting, SSL, text-in promo updates, and up to 2 layout edits per quarter.</p>
-              </div>
-            </article>
-            
-            <article class="card addon-card-compact">
-              <div>
-                <div class="addon-top-line">
-                  <h3>Automated Local Post &amp; Carousel Boost</h3>
-                  <strong class="addon-price-pill">
-                    
-                    <span class="addon-strike">$99</span>
-                    
-                    +$49/mo
-                  </strong>
-                </div>
-                <p class="hint">Automatically boosts your top weekly post to nearby local customers (ad spend billed to your card).</p>
-              </div>
-            </article>
-            
-
-            <article class="card addon-card-compact">
-              <div>
-                <div class="addon-top-line">
-                  <h3>Extra Social Channel</h3>
-                  <strong class="addon-price-pill">
-                    <span class="addon-strike">$20</span>
-                    +$10/mo
-                  </strong>
-                </div>
-                <p class="hint">Add Google Business Profile, LinkedIn, or Nextdoor onto Level 1 anytime.</p>
-              </div>
-            </article>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -405,21 +263,27 @@
       <div class="salon-hours-band" style="align-items: center;">
         <div>
           <span class="eyebrow" style="color: #c9c3ba;">Ready to Kick Off Week 1?</span>
-          <h2 class="serif-display" style="font-size: 1.85rem; color: #f6f3ee; margin-block: 0.25rem 0.35rem;">Start with Level 1 ($99/mo).</h2>
-          <p style="margin: 0; font-size: 0.92rem;">Reply &ldquo;Let&rsquo;s start Level 1&rdquo; and we&rsquo;ll send over your month-to-month setup link and 1-click Facebook &amp; Instagram connect link.</p>
+          <h2 class="serif-display" style="font-size: 1.85rem; color: #f6f3ee; margin-block: 0.25rem 0.35rem;">Pick $99/mo Social or $200/mo Everything.</h2>
+          <p style="margin: 0; font-size: 0.92rem;">Tap either button to reply &mdash; we&rsquo;ll open your 2-minute setup link and build your Week 1 preview right away.</p>
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
           <a
             class="btn-link"
             style="background: #f6f3ee; color: #181614; font-weight: 600;"
-            href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20start%20Level%201&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20start%20Level%201%20(%2499%2Fmo)%20for%20Jazzy%20J%27s!%20Send%20over%20the%20setup%20link."
+            href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20do%20the%20%24200%2Fmo%20Everything%20Plan&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20go%20with%20the%20%24200%2Fmo%20Everything%20Plan%20for%20Jazzy%20J%27s!"
           >
-            Email &ldquo;Let&rsquo;s Start Level 1&rdquo; &rarr;
+            Start $200/mo Everything &rarr;
+          </a>
+          <a
+            class="btn-link btn-secondary"
+            style="border-color: rgba(246,243,238,0.45); color: #f6f3ee;"
+            href="mailto:courtlandsw@gmail.com?subject=Jazzy%20J%20-%20Let%27s%20start%20Option%201%20(%2499%2Fmo)&amp;body=Hey%20Courtland%2C%0A%0ALet%27s%20start%20Option%201%20(%2499%2Fmo%20FB%20%2B%20IG)%20for%20Jazzy%20J%27s!"
+          >
+            Start $99/mo Social
           </a>
           
-          <a class="btn-link btn-secondary" style="border-color: rgba(246,243,238,0.4); color: #f6f3ee;" href="../onboard/">Open 2-Min Onboarding</a>
+          <a class="btn-link btn-secondary" style="border-color: rgba(246,243,238,0.45); color: #f6f3ee;" href="../onboard/">2-Min Onboarding</a>
           
-          <a class="btn-link btn-secondary" style="border-color: rgba(246,243,238,0.4); color: #f6f3ee;" href="../demo/">View 3 Sample Posts</a>
         </div>
       </div>
     </section>
@@ -430,6 +294,9 @@
       <div><strong>White Digital Group</strong> &middot; Courtland &amp; Jennifer White &middot; Abilene, TX</div>
       <div style="display: flex; gap: 1.25rem; flex-wrap: wrap;">
         <a href="../demo/">Sample Posts</a>
+        
+        <a href="../onboard/">2-Min Onboarding</a>
+        
         <a href="../index.html">Website Mockup</a>
         <a href="../terms/">Terms</a>
         <a href="../privacy/">Privacy</a>
