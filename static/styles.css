@@ -1958,6 +1958,7 @@ details.disclosure[open] > summary::before {
 /* Stack all tabpanels in 1 grid cell with zero box styles on [role="tabpanel"] itself so hidden="until-found" leaves zero empty strip */
 .service-panels-stack {
   display: grid;
+  align-items: start;
 }
 
 .service-panels-stack > [role="tabpanel"] {
@@ -1966,6 +1967,17 @@ details.disclosure[open] > summary::before {
   padding: 0;
   border: 0;
   background: transparent;
+}
+
+.service-panels-stack > [role="tabpanel"][hidden] {
+  pointer-events: none;
+  z-index: 0;
+}
+
+.service-panels-stack > [role="tabpanel"]:not([hidden]) {
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
 }
 
 .service-panel-inner {
@@ -1999,6 +2011,7 @@ details.disclosure[open] > summary::before {
   border: 1px solid var(--border-subtle);
   color: var(--text);
   text-decoration: none;
+  cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
